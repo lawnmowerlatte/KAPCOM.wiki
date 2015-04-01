@@ -1,0 +1,1 @@
+Welcome! KAPCOM is a platform for creating custom hardware controllers for Kerbal Space Program. It's designed to be reconfigured to suit your needs and budget. Usability is key, so if you see anything that can be improved or refined, please let me know.
